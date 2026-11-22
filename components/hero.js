@@ -13,6 +13,7 @@ export default function Hero() {
         <div className="grid md:grid-cols-2 gap-12 items-center">
 
           {/* Left Content Side */}
+
           <div>
             {/* 1. Main Heading */}
             <motion.h1
@@ -78,6 +79,7 @@ export default function Hero() {
                 <Image
                   src="/usman1.png"
                   alt="Syed Usman Ahmed"
+                  loading="eager"
                   fill
                   priority
                   className="object-cover "

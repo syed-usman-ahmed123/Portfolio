@@ -26,7 +26,7 @@ export default function Navbar() {
     window.addEventListener("scroll", handleScroll);
 
     // 2. Active section track
-    const sections = ["hero", "experience", "skills", "projects", "contact"];
+    const sections = ["hero", "experience", "skills", "projects", "certificates", "contact"];
     const observers = [];
 
     sections.forEach((id) => {
@@ -78,7 +78,7 @@ export default function Navbar() {
 
           {/* Desktop Menu  */}
           <ul className="hidden md:flex items-center gap-8 h-full text-sm" role="list">
-            {["experience", "skills", "projects", "contact"].map((item) => {
+            {["experience", "skills", "projects", "certificates", "contact"].map((item) => {
               const isActive = activeSection === item;
               return (
                 <li key={item} className="h-full flex items-center">
@@ -177,7 +177,7 @@ export default function Navbar() {
 
           {/* Drawer Links List */}
           <ul className="flex flex-col gap-5 text-base font-medium w-full" role="list">
-            {["experience", "skills", "projects", "contact"].map((item) => (
+            {["experience", "skills", "projects", "certificates", "contact"].map((item) => (
               <li key={item}>
                 <a
                   href={`#${item}`}

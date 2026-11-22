@@ -13,7 +13,7 @@ export default function ContactSection() {
     };
 
     return (
-        <section className="py-24 bg-[var(--primary-bg)] transition-colors duration-300" id="contact">
+        <section className="py-24 bg-[var(--section-bg)] transition-colors duration-300" id="contact">
             <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 w-full text-center">
 
                 {/* Section Header  */}
