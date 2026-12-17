@@ -107,7 +107,7 @@ export default function ContactSection() {
 
                         {/* 5. Resume Download Card */}
                         <a
-                            href="/my-resume.pdf" 
+                            href="/SYED USMAN AHMED.pdf" 
                             download
                             className="flex flex-col items-center p-6 bg-[var(--section-bg)] border border-[var(--card-border,rgba(0,0,0,0.06))] dark:border-[var(--card-border,rgba(255,255,255,0.08))] rounded-2xl hover:border-red-500 transition-all duration-300 group"
                         >
