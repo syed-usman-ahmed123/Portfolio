@@ -28,7 +28,7 @@ export default function ProjectsGridSection() {
             liveUrl: "https://vortex-threads-pohacfwx.myshopify.com/",
             githubUrl: "https://github.com/syed-usman-ahmed123/Vortex-threads",
             isShopify: true,
-            storePassword: "Usman.dev",
+            storePassword: "Usmandev",
             image: "/v-t.png"
         },
         {

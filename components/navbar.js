@@ -105,7 +105,7 @@ export default function Navbar() {
             {/* Theme Toggle */}
             <button
               onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
-              className="w-9 h-9 flex items-center justify-center rounded-full border border-[var(--secondary-text)]/30 hover:bg-[var(--secondary-bg)] transition-colors text-[var(--primary-text)]"
+              className=" cursor-pointer  w-9 h-9 flex items-center justify-center rounded-full border border-[var(--secondary-text)]/30 hover:bg-[var(--secondary-bg)] transition-colors text-[var(--primary-text)]"
               aria-label={theme === "dark" ? "Light mode" : "Dark mode"}
             >
               {theme === "dark" ? (
